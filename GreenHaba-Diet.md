@@ -7,5 +7,8 @@ I now weigh 195 pounds, after being 375 pounds 15 years ago. I so enjoy drinking
 The cornerstones of this diet 
 1. Drink every morning Green Tea with Habanero Peppers
 1. Practice a near zero fat vegan existence
-1. Before some meals, gulp down two each of pills, Berberine, Wobenzym N,   
+1. Before meals, gulp down Berberine, Wobenzym N, Prebiotic
 1. Often, spend an hour in the sun and break a sweat
+
+## Drink Green Tea with Habanero Peppers
+The first cornerstone is the easiest, you will become addicted to have cups of this tea to start your every day! 
