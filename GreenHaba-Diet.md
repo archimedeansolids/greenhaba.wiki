@@ -1,0 +1,16 @@
+# Welcome to the GreenHaba Diet
+## Green Tea with Habanero Peppers
+
+Hello, Mark Adams here, one of the five to solve the [Thirteenth Archimedean Solid](https://archimedeansolids.github.io/).
+I now weigh 195 pounds, after being 375 pounds 15 years ago. I so enjoy drinking my green tea with 5 homemade habanero cubes dropped in each cup. I like drinking it in a hot bath as its warmness permeates my body!
+
+The cornerstones of this diet 
+1. Drink every morning Green Tea with Habanero Peppers
+1. Practice a near zero fat vegan existence
+1. Often, spend an hour in the sun and break a sweat
+1. Before breakfast, gulp down 2x of each pill, Berberine, Wobenzym N,   
+  
+⋅⋅* Unordered sub-list. 
+1. Actual numbers don't matter, just that it's a number
+⋅⋅1. Ordered sub-list
+4. And another item.
