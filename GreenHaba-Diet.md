@@ -8,9 +8,4 @@ The cornerstones of this diet
 1. Drink every morning Green Tea with Habanero Peppers
 1. Practice a near zero fat vegan existence
 1. Often, spend an hour in the sun and break a sweat
-1. Before breakfast, gulp down 2x of each pill, Berberine, Wobenzym N,   
-  
-⋅⋅* Unordered sub-list. 
-1. Actual numbers don't matter, just that it's a number
-⋅⋅1. Ordered sub-list
-4. And another item.
+1. Before some meals, gulp down two each of pills, Berberine, Wobenzym N,   
