@@ -12,7 +12,7 @@ I now weigh 195 pounds, after being 375 pounds 15 years ago. So, I enjoy drinkin
 
 ## Mostly be a very **Low Fat** vegan
 
-Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com/blog/210/beginners-guide) and [John McDougall](https://www.drmcdougall.com/education/free-mcdougall-program-legacy/program-overview/) are basically the same as this diet. Over time, low fat diets first free your abdominal fat and around your digestive track of gut fungi. Only then can you burn up the fat. 
+Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com/blog/210/beginners-guide) and [John McDougall](https://www.drmcdougall.com/education/free-mcdougall-program-legacy/program-overview/) are basically the same as this diet. Over time, low fat diets free your abdominal fat and around your digestive track of gut fungi. Only then can you burn up the fat. 
 
 ## Drink Green tea with **Habanero** peppers
 The first cornerstone is the easiest, you will become addicted to have cups of this tea to start your day! 
