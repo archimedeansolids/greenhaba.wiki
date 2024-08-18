@@ -2,7 +2,7 @@
 ## that is to say the Green Tea with Habanero Peppers Diet!
 
 Hello, Mark Adams here, one of the five to solve the [Thirteenth Archimedean Solid](https://archimedeansolids.github.io/).
-I now weigh 195 pounds, after being 375 pounds 15 years ago. I so enjoy drinking green tea with some homemade habanero cubes dropped in the cup. I like drinking with a hot bath, warmness permeates the body!
+I now weigh 195 pounds, after being 375 pounds 15 years ago. I so enjoy drinking green tea with some homemade habanero cubes dropped in the cup. I like drinking while hot bathing, the Habaneros will permeate the body!
 
 ### The four cornerstones of this diet 
 1. Mostly be a very **Low Fat** vegan
