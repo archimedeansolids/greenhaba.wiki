@@ -6,7 +6,7 @@ I now weigh 195 pounds, after being 375 pounds 15 years ago. So, I enjoy drinkin
 
 ### The four cornerstones of this diet 
 1. Mostly be a very **Low Fat** vegan
-1. Drink Green Tea with **Habanero** peppers
+1. Drink Green tea with **Habanero** peppers
 1. Eat lots of raw **Sauerkraut**, raw Onions, Beans, and Fruit
 1. Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
 
