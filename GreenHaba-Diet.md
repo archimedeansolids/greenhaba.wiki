@@ -10,5 +10,12 @@ I now weigh 195 pounds, after being 375 pounds 15 years ago. So, I enjoy drinkin
 1. Eat lots of raw **Sauerkraut**, raw Onions, Beans, and Fruit
 1. Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
 
-## Drink Green Tea with Habanero Peppers
+## Mostly be a very **Low Fat** vegan
+
+## Drink Green tea with **Habanero** peppers
 The first cornerstone is the easiest, you will become addicted to have cups of this tea to start your every day! 
+
+
+## Eat lots of raw **Sauerkraut**, raw Onions, Beans, and Fruit
+
+Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
