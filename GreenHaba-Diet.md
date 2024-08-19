@@ -23,6 +23,6 @@ These foods and many others promote beneficial gut fermentation, the nutrients c
 Take with meals, these supplements help you.
 
 ## Other Considerations
-Vitamin D produced by you skin is far better than a pill, so try getting some sunshine every week. 
+Vitamin D produced by your skin is far better than a pill, so try getting some sunshine every week. 
 
 
