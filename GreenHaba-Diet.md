@@ -25,4 +25,21 @@ Take with meals, these supplements help you.
 ## Other Considerations
 Vitamin D produced by your skin is far better than a pill, so try getting some sunshine every week. 
 
+Non GMO corn
+
+IP6 fast
+
+Fungis in face
+
+Zenolite
+
+No enriched flour
+
+
+
+
+
+
+
+
 
