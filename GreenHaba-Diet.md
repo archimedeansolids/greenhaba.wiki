@@ -17,7 +17,12 @@ Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com
 This cornerstone is the easiest, because you will become addicted to cups of this tea!  The appearance of mammals forced dinosaurs to protect their eggs by moving their nests to cliffs, promoting evolution into birds. So, we helped make birds. Birds kept selecting the hotter peppers to better help free their bodies of fungi. Over millions of years, birds propagated only the hottest pepper seeds. **Hot Peppers are Birds Gift to Us!**
 
 ## Eat lots of raw **Sauerkraut**, raw Onions, Beans, and Fruit
-These foods and many others promote beneficial gut fermentation, the nutrients created help greatly help your body. 
+These foods and many others promote beneficial gut fermentation, the nutrients created greatly help your body. 
 
 ## Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
-Take with meals, these supplements help reduce, yes that's right, gut fungi! 
+Take with meals, these supplements help you.
+
+## Other Considerations
+Vitamin D produced by you skin is far better than a pill, so try getting some sunshine every week. 
+
+
