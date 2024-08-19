@@ -11,16 +11,13 @@ I now weigh 195 pounds, after being 375 pounds 15 years ago. I enjoy drinking gr
 1. Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
 
 ## Mostly be a very **Low Fat** vegan
-Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com/blog/210/beginners-guide) and [John McDougall](https://www.drmcdougall.com/education/free-mcdougall-program-legacy/program-overview/) are basically the same as this diet. Over time, very low fat diets free your abdominal fat and areas around your digestive track of gut fungi. Only then can you burn up that fat. 
+Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com/blog/210/beginners-guide) and [John McDougall](https://www.drmcdougall.com/education/free-mcdougall-program-legacy/program-overview/) are basically the same as this diet. Over time, low fat diets reduce your digestive track and abdominal fat of gut fungi. Gut fungus, Candida Parapsilosis, is well known for its great potency in secreting lipase. The lipases in the intestine perform essential roles in converting dietary triglycerides into monoglyceride and free fatty acid, contributing to fat accumulation in obese individuals. 
 
 ## Drink Green tea with **Habanero** peppers (Recipe 1.)
 This cornerstone is the easiest, because you will become addicted to cups of this tea!  The appearance of mammals forced dinosaurs to protect their eggs by moving their nests to cliffs, promoting evolution into birds. So, we helped make birds. Birds kept selecting the hotter peppers to better help free their bodies of fungi. Over millions of years, birds propagated only the hottest pepper seeds. **Hot Peppers are Birds Gift to Us!**
 
 ## Eat lots of raw **Sauerkraut**, raw Onions, Beans, and Fruit
-These foods and many others promote beneficial gut fermentation, the nutrients created help your body keep fungi out. 
+These foods and many others promote beneficial gut fermentation, the nutrients created help greatly help your body. 
 
 ## Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
-Take with meals. Being overweight at the belly probably means you have gut fungi, these supplements help reduce gut fungi. 
-
-## Candida Parapsilosis
-Candida Parapsilosis is well known for its great potency in secreting lipase. The lipases in the intestine perform essential roles in converting dietary triglycerides into monoglyceride and free fatty acid, contributing to fat accumulation in obese individuals.
+Take with meals, these supplements help reduce, yes that's right, gut fungi! 
