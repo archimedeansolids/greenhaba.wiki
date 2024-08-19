@@ -20,4 +20,4 @@ This cornerstone is the easiest, because you will become addicted to cups of thi
 These foods and many others promote benifical gut fermentation, the nutrients created help your body keep fungi out. Healthy microbiome inside the digestive track is **GOOD**, gut fungi around the outside of your digestive track and in fat is **BAD**.
 
 ## Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
-Take with meals. Overweight at the belly probably means you have gut fungi, these supplements help reduce the fungi. 
+Take with meals. Being overweight at the belly probably means you have gut fungi, these supplements help reduce fungi. 
