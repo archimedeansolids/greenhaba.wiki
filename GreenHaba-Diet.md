@@ -11,7 +11,7 @@ I now weigh 195 pounds, after being 375 pounds 15 years ago. So, I enjoy drinkin
 1. Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
 
 ## Mostly be a very **Low Fat** vegan
-Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com/blog/210/beginners-guide) and [John McDougall](https://www.drmcdougall.com/education/free-mcdougall-program-legacy/program-overview/) are basically the same as this diet. Over time, very low fat diets free your abdominal fat and around your digestive track of gut fungi. Only then can you burn up the fat. 
+Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com/blog/210/beginners-guide) and [John McDougall](https://www.drmcdougall.com/education/free-mcdougall-program-legacy/program-overview/) are basically the same as this diet. Over time, very low fat diets free your abdominal fat and areas around your digestive track of gut fungi. Only then can you burn up that fat. 
 
 ## Drink Green tea with **Habanero** peppers (Recipe 1.)
 This cornerstone is the easiest, because you will become addicted to cups of this tea!  The appearance of mammals forced dinosaurs to protect their eggs by moving their nests to cliffs, promoting evolution into birds. So, we helped make birds. Birds kept selecting the hotter peppers to better help their bodies keep fungi out. Birds propagated the hottest peppers seeds. Hot Peppers are birds gift to us!
