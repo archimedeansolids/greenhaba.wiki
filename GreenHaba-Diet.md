@@ -17,7 +17,7 @@ Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com
 This cornerstone is the easiest, because you will become addicted to cups of this tea!  The appearance of mammals forced dinosaurs to protect their eggs by moving their nests to cliffs, promoting evolution into birds. So, we helped make birds. Birds kept selecting the hotter peppers to better help their bodies keep fungi out, birds propagated the hottest pepper seeds. **Hot peppers are Birds Gift to Us!**
 
 ## Eat lots of raw **Sauerkraut**, raw Onions, Beans, and Fruit
-These foods and many others promote gut fermentation, the nutrients created help your bodies keep fungi out. Healthy microbiome inside the digestive track is **GOOD**, gut fungi around your digestive track is **BAD**.
+These foods and many others promote gut fermentation, the nutrients created help your body keep fungi out. Healthy microbiome inside the digestive track is **GOOD**, gut fungi around your digestive track is **BAD**.
 
 ## Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
 Take with meals. Overweight at the belly probably means you have gut fungi, these supplements help reduce the fungi. 
