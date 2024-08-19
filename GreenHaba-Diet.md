@@ -14,7 +14,7 @@ I now weigh 195 pounds, after being 375 pounds 15 years ago. I enjoy drinking gr
 Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com/blog/210/beginners-guide) and [John McDougall](https://www.drmcdougall.com/education/free-mcdougall-program-legacy/program-overview/) are basically the same as this diet. Over time, very low fat diets free your abdominal fat and areas around your digestive track of gut fungi. Only then can you burn up that fat. 
 
 ## Drink Green tea with **Habanero** peppers (Recipe 1.)
-This cornerstone is the easiest, because you will become addicted to cups of this tea!  The appearance of mammals forced dinosaurs to protect their eggs by moving their nests to cliffs, promoting evolution into birds. So, we helped make birds. Birds kept selecting the hotter peppers to better help their bodies keep fungi out, birds propagated the hottest pepper seeds. **Hot peppers are Birds Gift to Us!**
+This cornerstone is the easiest, because you will become addicted to cups of this tea!  The appearance of mammals forced dinosaurs to protect their eggs by moving their nests to cliffs, promoting evolution into birds. So, we helped make birds. Birds kept selecting the hotter peppers to better help their bodies keep fungi out, birds propagated the hottest pepper seeds. **Hot Peppers are Birds Gift to Us!**
 
 ## Eat lots of raw **Sauerkraut**, raw Onions, Beans, and Fruit
 These foods and many others promote benifical gut fermentation, the nutrients created help your body keep fungi out. Healthy microbiome inside the digestive track is **GOOD**, gut fungi around the outside of your digestive track and in fat is **BAD**.
