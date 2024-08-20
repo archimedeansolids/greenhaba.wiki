@@ -10,7 +10,7 @@ Hello, Mark Adams here, I now weigh 195 pounds, after being 375 pounds 15 years 
 1. Gulp lots of **Berberine Phytosome**, Wobenzym N, and Prebiotic pills
 
 ## Mostly be a very **Low Fat** vegan
-Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com/blog/210/beginners-guide) and [John McDougall](https://www.drmcdougall.com/education/free-mcdougall-program-legacy/program-overview/) are basically the same as this diet. For the small amount of fat, select foods with highly polyunsaturated vegetable oils like Walnuts, Sunflower seeds, Flax seeds, Corn oil
+Low Fat diets from popular doctors like [Joel Fuhrman](https://www.drfuhrman.com/blog/210/beginners-guide) and [John McDougall](https://www.drmcdougall.com/education/free-mcdougall-program-legacy/program-overview/) are basically the same as this diet. For the small amount of fat intake, select foods with highly polyunsaturated vegetable oils like Walnuts, Sunflower seeds, Flax seeds, and Corn.
 
 Over time, low fat diets reduce your digestive track and abdominal fat of gut fungus. Gut fungus, Candida Parapsilosis, is well known for its great potency in secreting lipase. The lipases in the intestine perform essential roles in converting dietary triglycerides into monoglyceride and free fatty acid, contributing to fat accumulation in obese individuals. 
 
